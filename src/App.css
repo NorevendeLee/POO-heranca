@@ -1,6 +1,94 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+/* src/App.css */
+
+body {
+  background: #f7f0ff;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
 }
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #6a0dad;
+  margin-bottom: 30px;
+}
+
+.animal-card {
+  background-color: #e9d8fd;
+  border-left: 6px solid #9f7aea;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease;
+}
+
+.animal-card:hover {
+  transform: scale(1.01);
+}
+
+.animal-name {
+  font-size: 1.5rem;
+  color: #4a148c;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.animal-action {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 10px;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px; /* Espaço entre os botões */
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  background-color: #9f7aea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #7e57c2;
+}
+
+input[type="text"],
+select {
+  padding: 10px 14px;
+  color: rgb(71, 12, 105);
+  background-color: white;
+  border: solid 1px;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 25%;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #9f7aea;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(159, 122, 234, 0.3);
+}
+
